@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "id": "c1",
+      "name": "Куртаҳо"
+    },
+    {
+      "id": "c2",
+      "name": "Шимҳо"
+    },
+    {
+      "id": "c3",
+      "name": "Пойафзол"
+    },
+    {
+      "name": "Румолхо",
+      "id": "mxoxtpaxkk42"
+    }
+  ],
+  "colors": [
+    {
+      "id": "k1",
+      "name": "Сиёҳ",
+      "hex": "#111111"
+    },
+    {
+      "id": "k2",
+      "name": "Сафед",
+      "hex": "#ffffff"
+    },
+    {
+      "id": "k3",
+      "name": "Кабуд",
+      "hex": "#2f5bd8"
+    },
+    {
+      "name": "Сурх",
+      "hex": "#ea1010",
+      "id": "mxoxvxb4k2dk"
+    },
+    {
+      "name": "Фиолетви",
+      "hex": "#b310e0",
+      "id": "mxoxwjnkh59s"
+    },
+    {
+      "name": "Розвий",
+      "hex": "#f358d7",
+      "id": "mxoxx4cnsc1m"
+    }
+  ],
+  "sizes": [
+    {
+      "id": "s1",
+      "name": "S"
+    },
+    {
+      "id": "s2",
+      "name": "M"
+    },
+    {
+      "id": "s3",
+      "name": "L"
+    },
+    {
+      "id": "s4",
+      "name": "XL"
+    },
+    {
+      "name": "2xl",
+      "id": "mxoxxftc7dta"
+    }
+  ],
+  "products": [
+    {
+      "name": "berdieva habiba",
+      "description": " sbjcksnckn",
+      "price": 100,
+      "stock": 20,
+      "categoryId": "c1",
+      "colorIds": [
+        "k2"
+      ],
+      "sizeIds": [
+        "s2"
+      ],
+      "image": "knckskck",
+      "id": "mxoxsmq7c2z9"
+    }
+  ]
+}
